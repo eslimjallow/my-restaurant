@@ -1,0 +1,38 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Archivos temporales
+*.tmp
+*.log
+*.cache
+
+# Archivos de configuración local (si los hay)
+.env
+.env.local
+config.local.js
+
+# Archivos de respaldo
+*.bak
+*.backup
+*~
+
+# Node modules (si se agrega Node.js en el futuro)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Archivos de compilación
+dist/
+build/
+*.min.js.map
+

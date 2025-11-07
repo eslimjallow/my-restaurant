@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gallery of images showcasing our dishes, atmosphere and culinary experiences.">
+    <title>Gallery - Eslim Restaurant</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/utils.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Eslim</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="reservations.html" class="nav-link cta-nav">Reserve</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1920&q=80'); background-size: cover; background-position: center;">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1 class="page-hero-title">Gallery</h1>
+            <p class="page-hero-subtitle">Every moment is a work of art</p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filters" id="galleryFilters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="platos">Dishes</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+                <button class="filter-btn" data-filter="eventos">Events</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-category="platos">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&q=80" alt="Premium Wagyu dish" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Premium Wagyu</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="platos">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=600&q=80" alt="Truffle risotto" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Truffle Risotto</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" alt="Main dining room" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Main Dining Room</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="platos">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=600&q=80" alt="Wild salmon dish" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Wild Salmon</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="eventos">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80" alt="Special dinner event" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Special Dinner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Bar counter" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Bar Counter</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="platos">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80" alt="Special dessert" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Special Dessert</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="eventos">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600&q=80" alt="Tasting night event" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Tasting Night</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="interior">
+                    <div class="gallery-image">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Outdoor terrace" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Outdoor Terrace</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="footer-title">Eslim Restaurant</h3>
+                    <p class="footer-description">
+                        Where culinary excellence meets exceptional hospitality.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-subtitle">Contact</h4>
+                    <ul class="footer-info">
+                        <li>📍 Main Street, 123</li>
+                        <li>📞 +1 234 567 890</li>
+                        <li>✉️ info@eslimrestaurant.com</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-subtitle">Hours</h4>
+                    <ul class="footer-info">
+                        <li>Tuesday - Thursday: 7:00 PM - 11:00 PM</li>
+                        <li>Friday - Saturday: 7:00 PM - 12:00 AM</li>
+                        <li>Sunday: 1:00 PM - 5:00 PM</li>
+                        <li>Monday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="newsletter">
+                    <h4 class="newsletter-title">Newsletter</h4>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+                    <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                    <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+                </div>
+                <p class="footer-copyright">
+                    &copy; 2024 Eslim Restaurant. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
+

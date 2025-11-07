@@ -1,0 +1,103 @@
+/**
+ * Variables CSS - Sistema de diseño
+ * Define colores, tipografía y espaciados del tema
+ */
+
+:root {
+    /* Colores Principales - Paleta Moderna y Profesional */
+    --color-primary: #D4A574; /* Dorado elegante y sofisticado */
+    --color-primary-dark: #B8945F;
+    --color-primary-light: #E8D4B8;
+    
+    --color-accent: #C9A961; /* Acento dorado */
+    --color-accent-dark: #A68B4F;
+    
+    /* Colores Neutros */
+    --color-black: #0F0F0F; /* Negro más profundo y moderno */
+    --color-dark: #1F1F1F;
+    --color-gray: #6B6B6B;
+    --color-light-gray: #E8E8E8;
+    --color-white: #FFFFFF;
+    
+    /* Colores de Fondo */
+    --color-bg-primary: #FFFFFF;
+    --color-bg-secondary: #FAFAFA;
+    --color-bg-dark: #0F0F0F;
+    --color-bg-overlay: rgba(15, 15, 15, 0.75);
+    
+    /* Colores de Texto */
+    --color-text-primary: #0F0F0F;
+    --color-text-secondary: #5A5A5A;
+    --color-text-light: #FFFFFF;
+    
+    /* Tipografía */
+    --font-primary: 'Playfair Display', serif;
+    --font-secondary: 'Inter', sans-serif;
+    
+    /* Tamaños de Fuente */
+    --font-size-xs: 0.75rem;    /* 12px */
+    --font-size-sm: 0.875rem;   /* 14px */
+    --font-size-base: 1rem;     /* 16px */
+    --font-size-lg: 1.125rem;   /* 18px */
+    --font-size-xl: 1.25rem;    /* 20px */
+    --font-size-2xl: 1.5rem;    /* 24px */
+    --font-size-3xl: 2rem;      /* 32px */
+    --font-size-4xl: 2.5rem;    /* 40px */
+    --font-size-5xl: 3rem;      /* 48px */
+    --font-size-6xl: 3.75rem;   /* 60px */
+    
+    /* Espaciado */
+    --spacing-xs: 0.5rem;   /* 8px */
+    --spacing-sm: 1rem;     /* 16px */
+    --spacing-md: 1.5rem;   /* 24px */
+    --spacing-lg: 2rem;     /* 32px */
+    --spacing-xl: 3rem;     /* 48px */
+    --spacing-2xl: 4rem;    /* 64px */
+    --spacing-3xl: 6rem;    /* 96px */
+    
+    /* Bordes */
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-xl: 16px;
+    
+    /* Sombras */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+    
+    /* Transiciones */
+    --transition-fast: 0.2s ease;
+    --transition-base: 0.3s ease;
+    --transition-slow: 0.5s ease;
+    
+    /* Z-index Layers */
+    --z-base: 1;
+    --z-dropdown: 100;
+    --z-sticky: 200;
+    --z-modal: 300;
+    --z-tooltip: 400;
+    
+    /* Container */
+    --container-max-width: 1200px;
+    --container-padding: 1.5rem;
+}
+
+/* Media Queries Variables */
+@media (min-width: 768px) {
+    :root {
+        --container-padding: 2rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    :root {
+        --container-padding: 3rem;
+    }
+}
+
+
+
+
+

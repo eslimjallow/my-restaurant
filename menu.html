@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover our exquisite menu with dishes prepared with the finest seasonal ingredients.">
+    <title>Menu - Eslim Restaurant</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/utils.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Eslim</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="reservations.html" class="nav-link cta-nav">Reserve</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80'); background-size: cover; background-position: center;">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <h1 class="page-hero-title">Our Menu</h1>
+            <p class="page-hero-subtitle">Flavors that tell stories</p>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-filters" id="menuFilters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="entradas">Appetizers</button>
+                <button class="filter-btn" data-category="principales">Main Courses</button>
+                <button class="filter-btn" data-category="postres">Desserts</button>
+                <button class="filter-btn" data-category="bebidas">Beverages</button>
+            </div>
+
+            <div class="menu-categories">
+                <div class="menu-category" data-category="entradas">
+                    <h2 class="category-title">Appetizers</h2>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Wagyu Carpaccio</h3>
+                                <span class="item-price">€32</span>
+                            </div>
+                            <p class="item-description">
+                                Wagyu carpaccio with arugula, parmesan cheese and black truffle oil
+                            </p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Tuna Tartare</h3>
+                                <span class="item-price">€28</span>
+                            </div>
+                            <p class="item-description">
+                                Bluefin tuna tartare with avocado, chives and ponzu sauce
+                            </p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Foie Gras</h3>
+                                <span class="item-price">€35</span>
+                            </div>
+                            <p class="item-description">
+                                Pan-seared foie gras with fig compote and brioche bread
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category" data-category="principales">
+                    <h2 class="category-title">Main Courses</h2>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Premium Wagyu A5</h3>
+                                <span class="item-price">€85</span>
+                            </div>
+                            <p class="item-description">
+                                A5 Wagyu beef with red wine reduction, truffled mashed potatoes and seasonal vegetables
+                            </p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Black Truffle Risotto</h3>
+                                <span class="item-price">€65</span>
+                            </div>
+                            <p class="item-description">
+                                Creamy risotto with Italian black truffle, Parmigiano Reggiano and butter
+                            </p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Wild Salmon</h3>
+                                <span class="item-price">€45</span>
+                            </div>
+                            <p class="item-description">
+                                Wild salmon with beetroot puree, sautéed spinach and aromatic herbs
+                            </p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Suckling Lamb</h3>
+                                <span class="item-price">€58</span>
+                            </div>
+                            <p class="item-description">
+                                Suckling lamb leg with rosemary, roasted potatoes and natural jus reduction
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category" data-category="postres">
+                    <h2 class="category-title">Desserts</h2>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Chocolate Soufflé</h3>
+                                <span class="item-price">€18</span>
+                            </div>
+                            <p class="item-description">
+                                Belgian chocolate soufflé with vanilla ice cream and caramel sauce
+                            </p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Cheesecake</h3>
+                                <span class="item-price">€16</span>
+                            </div>
+                            <p class="item-description">
+                                Creamy cheesecake with red berry coulis and meringue
+                            </p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Crème Brûlée</h3>
+                                <span class="item-price">€15</span>
+                            </div>
+                            <p class="item-description">
+                                Classic crème brûlée with caramelized sugar and butter cookies
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category" data-category="bebidas">
+                    <h2 class="category-title">Beverages</h2>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">House Wines</h3>
+                                <span class="item-price">From €25</span>
+                            </div>
+                            <p class="item-description">
+                                Selection of local and international wines, see our full wine list
+                            </p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3 class="item-name">Craft Cocktails</h3>
+                                <span class="item-price">€12</span>
+                            </div>
+                            <p class="item-description">
+                                Exclusive cocktails prepared by our mixologist, made with premium ingredients
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="footer-title">Eslim Restaurant</h3>
+                    <p class="footer-description">
+                        Where culinary excellence meets exceptional hospitality.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-subtitle">Contact</h4>
+                    <ul class="footer-info">
+                        <li>📍 Main Street, 123</li>
+                        <li>📞 +1 234 567 890</li>
+                        <li>✉️ info@eslimrestaurant.com</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-subtitle">Hours</h4>
+                    <ul class="footer-info">
+                        <li>Tuesday - Thursday: 7:00 PM - 11:00 PM</li>
+                        <li>Friday - Saturday: 7:00 PM - 12:00 AM</li>
+                        <li>Sunday: 1:00 PM - 5:00 PM</li>
+                        <li>Monday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="newsletter">
+                    <h4 class="newsletter-title">Newsletter</h4>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+                    <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                    <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+                </div>
+                <p class="footer-copyright">
+                    &copy; 2024 Eslim Restaurant. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
+
